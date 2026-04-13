@@ -16,3 +16,5 @@ Se trabajó con ramas y resolución de conflictos mediante merge.
 
 ## 👨‍💻 Autor
 Fabian
+## 📈 Mejora
+Se optimizó la documentación del proyecto.
